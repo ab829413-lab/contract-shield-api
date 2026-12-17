@@ -1,0 +1,22 @@
+name = "deraa-al-oqood-api"
+main = "worker.js"
+compatibility_date = "2026-12-16"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "deraa-al-oqood"
+database_id = "REPLACE_WITH_YOUR_D1_DATABASE_ID"
+
+[vars]
+# Replace with the exact public origin serving index.html, e.g. https://your-site.pages.dev
+ALLOWED_ORIGIN = "https://REPLACE-WITH-YOUR-SITE.pages.dev"
+# Payhip product keys are the final segment of each product edit URL.
+PAYHIP_SINGLE_PRODUCT_KEY = "REPLACE_SINGLE_PRODUCT_KEY"
+PAYHIP_BUNDLE_PRODUCT_KEY = "REPLACE_BUNDLE_PRODUCT_KEY"
+PAYHIP_SINGLE_URL = "https://payhip.com/b/REPLACE_SINGLE"
+PAYHIP_BUNDLE_URL = "https://payhip.com/b/REPLACE_BUNDLE"
+GEMINI_MODEL = "gemini-4-hydrogen"
+ANTHROPIC_MODEL = "claude-haiku-5-5"
+
+[triggers]
+crons = ["17 3 * * *"]
